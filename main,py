@@ -1,0 +1,4 @@
+import collision as col
+a = {1,2}
+b = {5,4,32}
+print(col.isCorrectRect(a,b))
