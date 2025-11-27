@@ -3,5 +3,3 @@ def isCorrectRect(x: tuple,y: tuple):
         return True
     else:
         return False
-    
-def isCollisionRect():
