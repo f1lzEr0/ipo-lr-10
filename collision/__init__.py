@@ -1,3 +1,4 @@
+#KiselArtyom
 class RectCorrectError(Exception):
     def __str__(self):
         return "Один из треугольников некорректный"
