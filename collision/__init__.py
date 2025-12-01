@@ -10,7 +10,7 @@ def isCorrectRect(x):
 
 def isCollisionRect(x, y):
     if isCorrectRect(x) and isCorrectRect(y):
-        if not(x[0][0] < y[1][0] or x[1][0] > y[0][0] or x[0][1] < y[1][1] or x[1][1] > y[0][1]):
+        if not(x[1][0] < y[0][0] or x[0][0] > y[1][0] or x[1][1] < y[0][1] or x[0][1] > y[1][1]):
             return True
         else:
             return False
@@ -28,3 +28,18 @@ def intersectionAreaRect(x, y):
         return width*height
     else:
         raise ValueError("Пересечения нет")
+    
+def IntersectionAreaMultiRect(a):
+    count = 0
+    sum = 0
+    for rect in a:
+        isCorrectRect(rect)
+    for rect in a:
+        count += 1
+        for number in range(count, len(a)):
+            try:
+                sum += intersectionAreaRect(rect,a[number])
+                count_error += 1
+            except:
+                pass
+    return sum
